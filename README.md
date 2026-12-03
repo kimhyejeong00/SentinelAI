@@ -37,6 +37,7 @@ http://localhost:8000
 
 1. 관리 → 기준 문서에서 정책 문서 업로드 (.md, .txt, .pdf, .xlsx). 예시: `data/example-regulations/`
 2. 서버 수집 노드 설치: [`node/README.md`](node/README.md)
+3. 아키텍처, 셋업, 소스 구조, API 상세: [`HANDOVER.md`](HANDOVER.md)
 
 ## Stop
 
